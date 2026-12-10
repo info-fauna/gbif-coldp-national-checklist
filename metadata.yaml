@@ -1,0 +1,25 @@
+title: Swiss national Checklist
+issued: 2026-12-02
+version: 0.1
+creator:
+ -
+  given: Gwenaëlle
+  family: Salamin
+  department: GBIF.ch
+  city: Neuchâtel
+  state: Neuchâtel
+  country: CH
+  email: gwenaelle.salamin@gbif.ch
+  address: "Neuchâtel, Neuchâtel, Switzerland"
+publisher:
+  city: Neuchâtel
+  state: Neuchâtel
+  country: CH
+  url: https://www.infospecies.ch/de/
+  address: "Neuchâtel, Neuchâtel, Switzerland"
+  organisation: InfoSpecies
+keyword: []
+geographicScope: Switzerland
+taxonomicGroupScope: []
+license: cc by
+source: []
