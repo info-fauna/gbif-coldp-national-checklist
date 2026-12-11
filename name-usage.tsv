@@ -314,6 +314,7 @@ infospecies.ch:F209	guid:6248DEEFDB21ACF0E063A011000ADCD3	Meropidae		infospecies
 infospecies.ch:F45	guid:6248AE2C9AF925FEE063A011000AB31B	Metzgeriaceae	H.Klinggr.	infospecies.ch:O17	family	accepted			0			
 infospecies.ch:F46	guid:6248AE2C9AFA25FEE063A011000AB31B	Mniaceae	Schw_gr.	infospecies.ch:O54	family	accepted	s.l.		0			NISM: s.l., {doch inkl. Pohlia!}, sensu CL
 infospecies.ch:F47	guid:6248AE2C9AFB25FEE063A011000AB31B	Moerckiaceae	K.I.Goebel ex Stotler & Crand.-Stotl.	infospecies.ch:O49	family	accepted			0			NISM: incl. Cordaeaceae, = Moerchioideae, sensu Damsholt
+infospecies.ch:F277	guid:625A197C14AB67DAE063A011000A8C8C	Molossidae	aggr.		family	accepted			0			
 infospecies.ch:F169	guid:6248DEEFDAF9ACF0E063A011000ADCD3	Motacillidae		infospecies.ch:O85	family	accepted						
 infospecies.ch:F162	guid:6248DEEFDAF2ACF0E063A011000ADCD3	Muscicapidae		infospecies.ch:O85	family	accepted						
 infospecies.ch:F132	guid:6248DEEFDAD4ACF0E063A011000ADCD3	Musophagidae		infospecies.ch:O63	family	accepted						
@@ -383,6 +384,7 @@ infospecies.ch:F181	guid:6248DEEFDB05ACF0E063A011000ADCD3	Recurvirostridae		info
 infospecies.ch:F153	guid:6248DEEFDAE9ACF0E063A011000ADCD3	Regulidae		infospecies.ch:O85	family	accepted						
 infospecies.ch:F136	guid:6248DEEFDAD8ACF0E063A011000ADCD3	Remizidae		infospecies.ch:O85	family	accepted						
 infospecies.ch:F60	guid:6248AE2C9B0825FEE063A011000AB31B	Rhabdoweisiaceae	Limpr.	infospecies.ch:O11	family	accepted			0			NISM: excl. Cnestrum, sensu Goffinet ua
+infospecies.ch:F278	guid:625A197C14AC67DAE063A011000A8C8C	Rhinolophidae	aggr.		family	accepted			0			
 infospecies.ch:F61	guid:6248AE2C9B0925FEE063A011000AB31B	Rhytidiaceae	Broth.	infospecies.ch:O38	family	accepted			0			
 infospecies.ch:F62	guid:6248AE2C9B0A25FEE063A011000AB31B	Ricciaceae	Rchb.	infospecies.ch:O44	family	accepted			0			
 infospecies.ch:F63	guid:6248AE2C9B0B25FEE063A011000AB31B	Riellaceae	Engl.	infospecies.ch:O24	family	accepted			0			
@@ -435,6 +437,7 @@ infospecies.ch:F273	guid:62495011883F8482E063A011000A3204	Umbilicariaceae		infos
 infospecies.ch:F207	guid:6248DEEFDB1FACF0E063A011000ADCD3	Upupidae		infospecies.ch:O80	family	accepted						
 infospecies.ch:F274	guid:6249501188408482E063A011000A3204	Vahliellaceae		infospecies.ch:O107	family	accepted						
 infospecies.ch:F275	guid:6249501188418482E063A011000A3204	Verrucariaceae		infospecies.ch:O118	family	accepted						
+infospecies.ch:F279	guid:625A197C14AD67DAE063A011000A8C8C	Vespertilionidae	aggr.		family	accepted			0			
 infospecies.ch:F276	guid:6249501188428482E063A011000A3204	Vezdaeaceae			family	accepted						
 infospecies.ch:F165	guid:6248DEEFDAF5ACF0E063A011000ADCD3	Viduidae		infospecies.ch:O85	family	accepted						
 infospecies.ch:G193	guid:6248AE2C9C2525FEE063A011000AB31B	Abietinella	M_ll.Hal.	infospecies.ch:F72	genus	accepted			0	terrestrial		
@@ -525,6 +528,7 @@ infospecies.ch:G866	guid:6249501187978482E063A011000A3204	Bacidina		infospecies.
 infospecies.ch:G689	guid:6249501186E68482E063A011000A3204	Baeomyces			genus	accepted				terrestrial		
 infospecies.ch:G867	guid:6249501187988482E063A011000A3204	Bagliettoa		infospecies.ch:F275	genus	accepted				terrestrial		
 infospecies.ch:G584	guid:6248DEEFDA8BACF0E063A011000ADCD3	Balearica		infospecies.ch:F177	genus	accepted						
+infospecies.ch:G973	guid:625A197C14A367DAE063A011000A8C8C	Barbastella sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G16	guid:6248AE2C9B7425FEE063A011000AB31B	Barbilophozia	Loeske	infospecies.ch:F119	genus	accepted	s.l.		0	terrestrial		NISM: s.l. | excl. L. sudetica
 infospecies.ch:G281	guid:6248AE2C9C7D25FEE063A011000AB31B	Barbula	Hedw., nom. cons.	infospecies.ch:F82	genus	accepted			0	terrestrial		NISM: s.str. | excl. Hydrogonium, Streblotrichum, Didymodon, Pseudocrossidium
 infospecies.ch:G79	guid:6248AE2C9BB325FEE063A011000AB31B	Bartramia	Hedw., nom. cons.	infospecies.ch:F8	genus	accepted			0	terrestrial		
@@ -737,6 +741,7 @@ infospecies.ch:G108	guid:6248AE2C9BD025FEE063A011000AB31B	Ephemerum	Hampe, nom. 
 infospecies.ch:G724	guid:6249501187098482E063A011000A3204	Epilichen			genus	accepted				terrestrial		
 infospecies.ch:G725	guid:62495011870A8482E063A011000A3204	Epiphloea		infospecies.ch:F224	genus	accepted				terrestrial		
 infospecies.ch:G109	guid:6248AE2C9BD125FEE063A011000AB31B	Epipterygium	Lindb.	infospecies.ch:F46	genus	accepted			0	terrestrial		
+infospecies.ch:G974	guid:625A197C14A467DAE063A011000A8C8C	Eptesicus sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G26	guid:6248AE2C9B7E25FEE063A011000AB31B	Eremonotus	Lindb. & Kaal. ex Pearson	infospecies.ch:F108	genus	accepted			0	terrestrial		
 infospecies.ch:G350	guid:6248DEEFD9A1ACF0E063A011000ADCD3	Eremophila		infospecies.ch:F140	genus	accepted						
 infospecies.ch:G351	guid:6248DEEFD9A2ACF0E063A011000ADCD3	Erithacus		infospecies.ch:F162	genus	accepted						
@@ -861,6 +866,7 @@ infospecies.ch:G300	guid:6248AE2C9C9025FEE063A011000AB31B	Hypnum	Hedw., nom. con
 infospecies.ch:G930	guid:6249501187D78482E063A011000A3204	Hypocenomyce		infospecies.ch:F247	genus	accepted				terrestrial		
 infospecies.ch:G931	guid:6249501187D88482E063A011000A3204	Hypogymnia		infospecies.ch:F249	genus	accepted				terrestrial		
 infospecies.ch:G750	guid:6249501187238482E063A011000A3204	Hypotrachyna		infospecies.ch:F249	genus	accepted				terrestrial		
+infospecies.ch:G975	guid:625A197C14A567DAE063A011000A8C8C	Hypsugo sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G395	guid:6248DEEFD9CEACF0E063A011000ADCD3	Ichthyaetus		infospecies.ch:F188	genus	accepted						
 infospecies.ch:G751	guid:6249501187248482E063A011000A3204	Icmadophila		infospecies.ch:F234	genus	accepted				terrestrial		
 infospecies.ch:G396	guid:6248DEEFD9CFACF0E063A011000ADCD3	Icterus		infospecies.ch:F174	genus	accepted						
@@ -983,6 +989,7 @@ infospecies.ch:G256	guid:6248AE2C9C6425FEE063A011000AB31B	Microhypnum	Jan Kuc?er
 infospecies.ch:G229	guid:6248AE2C9C4925FEE063A011000AB31B	Microlejeunea	(Spruce) Steph.	infospecies.ch:F39	genus	accepted			0	terrestrial		
 infospecies.ch:G131	guid:6248AE2C9BE725FEE063A011000AB31B	Mielichhoferia	Nees & Hornsch.	infospecies.ch:F46	genus	accepted			0	terrestrial		
 infospecies.ch:G435	guid:6248DEEFD9F6ACF0E063A011000ADCD3	Milvus		infospecies.ch:F206	genus	accepted						
+infospecies.ch:G970	guid:625A197C14A067DAE063A011000A8C8C	Miniopterus sp.	aggr.		genus	accepted			0	terrestrial		
 infospecies.ch:G781	guid:6249501187428482E063A011000A3204	Miriquidica		infospecies.ch:F236	genus	accepted				terrestrial		
 infospecies.ch:G132	guid:6248AE2C9BE825FEE063A011000AB31B	Mnium	Hedw., nom. cons.	infospecies.ch:F46	genus	accepted			0	terrestrial		
 infospecies.ch:G40	guid:6248AE2C9B8C25FEE063A011000AB31B	Moerckia	Gottsche	infospecies.ch:F47	genus	accepted			0	terrestrial		NISM: incl. Cordaea, sensu S_2016
@@ -1000,6 +1007,7 @@ infospecies.ch:G783	guid:6249501187448482E063A011000A3204	Mycoporum			genus	acce
 infospecies.ch:G442	guid:6248DEEFD9FDACF0E063A011000ADCD3	Mycteria		infospecies.ch:F192	genus	accepted						
 infospecies.ch:G443	guid:6248DEEFD9FEACF0E063A011000ADCD3	Myiopsitta		infospecies.ch:F124	genus	accepted						
 infospecies.ch:G41	guid:6248AE2C9B8D25FEE063A011000AB31B	Mylia	Gray	infospecies.ch:F48	genus	accepted			0	terrestrial		NISM: incl. Leiomylia
+infospecies.ch:G976	guid:625A197C14A667DAE063A011000A8C8C	Myotis sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G900	guid:6249501187B98482E063A011000A3204	Myriolecis		infospecies.ch:F236	genus	accepted				terrestrial		
 infospecies.ch:G784	guid:6249501187458482E063A011000A3204	Myriospora		infospecies.ch:F211	genus	accepted				terrestrial		
 infospecies.ch:G133	guid:6248AE2C9BE925FEE063A011000AB31B	Myurella	Schimp.	infospecies.ch:F78	genus	accepted			0	terrestrial		
@@ -1019,6 +1027,7 @@ infospecies.ch:G43	guid:6248AE2C9B8F25FEE063A011000AB31B	Nowellia	Mitt.	infospec
 infospecies.ch:G449	guid:6248DEEFDA04ACF0E063A011000ADCD3	Nucifraga		infospecies.ch:F134	genus	accepted						
 infospecies.ch:G450	guid:6248DEEFDA05ACF0E063A011000ADCD3	Numenius		infospecies.ch:F184	genus	accepted						
 infospecies.ch:G451	guid:6248DEEFDA06ACF0E063A011000ADCD3	Numida		infospecies.ch:F126	genus	accepted						
+infospecies.ch:G977	guid:625A197C14A767DAE063A011000A8C8C	Nyctalus sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G452	guid:6248DEEFDA07ACF0E063A011000ADCD3	Nycticorax		infospecies.ch:F198	genus	accepted						
 infospecies.ch:G3	guid:6248AE2C9B6725FEE063A011000AB31B	Nyholmiella	Holmen & E.Warncke	infospecies.ch:F51	genus	accepted			0	terrestrial		
 infospecies.ch:G453	guid:6248DEEFDA08ACF0E063A011000ADCD3	Nymphicus		infospecies.ch:F123	genus	accepted						
@@ -1102,6 +1111,7 @@ infospecies.ch:G484	guid:6248DEEFDA27ACF0E063A011000ADCD3	Picoides		infospecies.
 infospecies.ch:G485	guid:6248DEEFDA28ACF0E063A011000ADCD3	Picus		infospecies.ch:F121	genus	accepted						
 infospecies.ch:G651	guid:6249501186C08482E063A011000A3204	Pilophorus		infospecies.ch:F221	genus	accepted				terrestrial		
 infospecies.ch:G486	guid:6248DEEFDA29ACF0E063A011000ADCD3	Pinicola		infospecies.ch:F170	genus	accepted						
+infospecies.ch:G978	guid:625A197C14A867DAE063A011000A8C8C	Pipistrellus sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G798	guid:6249501187538482E063A011000A3204	Placidiopsis		infospecies.ch:F275	genus	accepted				terrestrial		
 infospecies.ch:G799	guid:6249501187548482E063A011000A3204	Placidium		infospecies.ch:F275	genus	accepted				terrestrial		
 infospecies.ch:G800	guid:6249501187558482E063A011000A3204	Placocarpus		infospecies.ch:F275	genus	accepted				terrestrial		
@@ -1122,6 +1132,7 @@ infospecies.ch:G489	guid:6248DEEFDA2CACF0E063A011000ADCD3	Platycercus		infospeci
 infospecies.ch:G234	guid:6248AE2C9C4E25FEE063A011000AB31B	Platydictya	Berk.	infospecies.ch:F78	genus	accepted			0	terrestrial		
 infospecies.ch:G149	guid:6248AE2C9BF925FEE063A011000AB31B	Platygyrium	Schimp., nom. cons.	infospecies.ch:F117	genus	accepted			0	terrestrial		
 infospecies.ch:G271	guid:6248AE2C9C7325FEE063A011000AB31B	Platyhypnum	Loeske	infospecies.ch:F80	genus	accepted	s.l.		0	terrestrial		NISM: s.l. | incl. H. duriuscula, = Ochyraea, sensu Kucera 2012; and excl. H. montanum TEMP TODO
+infospecies.ch:G979	guid:625A197C14A967DAE063A011000A8C8C	Plecotus sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G490	guid:6248DEEFDA2DACF0E063A011000ADCD3	Plectrophenax		infospecies.ch:F171	genus	accepted						
 infospecies.ch:G491	guid:6248DEEFDA2EACF0E063A011000ADCD3	Plegadis		infospecies.ch:F195	genus	accepted						
 infospecies.ch:G804	guid:6249501187598482E063A011000A3204	Pleopsidium		infospecies.ch:F211	genus	accepted				terrestrial		
@@ -1224,6 +1235,7 @@ infospecies.ch:G520	guid:6248DEEFDA4BACF0E063A011000ADCD3	Regulus		infospecies.c
 infospecies.ch:G826	guid:62495011876F8482E063A011000A3204	Reichlingia		infospecies.ch:F214	genus	accepted				terrestrial		
 infospecies.ch:G521	guid:6248DEEFDA4CACF0E063A011000ADCD3	Remiz		infospecies.ch:F136	genus	accepted						
 infospecies.ch:G165	guid:6248AE2C9C0925FEE063A011000AB31B	Rhabdoweisia	Bruch & Schimp.	infospecies.ch:F60	genus	accepted			0	terrestrial		
+infospecies.ch:G972	guid:625A197C14A267DAE063A011000A8C8C	Rhinolophus sp.	aggr.	infospecies.ch:F278	genus	accepted			0	terrestrial		
 infospecies.ch:G957	guid:6249501187F28482E063A011000A3204	Rhizocarpon			genus	accepted				terrestrial		
 infospecies.ch:G166	guid:6248AE2C9C0A25FEE063A011000AB31B	Rhizomnium	(Broth.) T.J.Kop.	infospecies.ch:F46	genus	accepted			0	terrestrial		
 infospecies.ch:G827	guid:6249501187708482E063A011000A3204	Rhizoplaca		infospecies.ch:F236	genus	accepted				terrestrial		
@@ -1318,6 +1330,7 @@ infospecies.ch:G549	guid:6248DEEFDA68ACF0E063A011000ADCD3	Syrrhaptes		infospecie
 infospecies.ch:G248	guid:6248AE2C9C5C25FEE063A011000AB31B	Syzygiella	Spruce	infospecies.ch:F0	genus	accepted			0	terrestrial		
 infospecies.ch:G550	guid:6248DEEFDA69ACF0E063A011000ADCD3	Tachybaptus		infospecies.ch:F130	genus	accepted						
 infospecies.ch:G552	guid:6248DEEFDA6BACF0E063A011000ADCD3	Tachymarptis		infospecies.ch:F200	genus	accepted						
+infospecies.ch:G971	guid:625A197C14A167DAE063A011000A8C8C	Tadarida sp.	aggr.	infospecies.ch:F277	genus	accepted			0	terrestrial		
 infospecies.ch:G553	guid:6248DEEFDA6CACF0E063A011000ADCD3	Tadorna		infospecies.ch:F205	genus	accepted						
 infospecies.ch:G554	guid:6248DEEFDA6DACF0E063A011000ADCD3	Taeniopygia		infospecies.ch:F166	genus	accepted						
 infospecies.ch:G63	guid:6248AE2C9BA325FEE063A011000AB31B	Targionia	L.	infospecies.ch:F70	genus	accepted			0	terrestrial		
@@ -1386,6 +1399,7 @@ infospecies.ch:G856	guid:62495011878D8482E063A011000A3204	Varicellaria		infospec
 infospecies.ch:G968	guid:6249501187FD8482E063A011000A3204	Verrucaria		infospecies.ch:F275	genus	accepted				terrestrial		
 infospecies.ch:G857	guid:62495011878E8482E063A011000A3204	Verrucula		infospecies.ch:F275	genus	accepted				terrestrial		
 infospecies.ch:G858	guid:62495011878F8482E063A011000A3204	Verruculopsis		infospecies.ch:F275	genus	accepted				terrestrial		
+infospecies.ch:G980	guid:625A197C14AA67DAE063A011000A8C8C	Vespertilio sp.	aggr.	infospecies.ch:F279	genus	accepted			0	terrestrial		
 infospecies.ch:G574	guid:6248DEEFDA81ACF0E063A011000ADCD3	Vidua		infospecies.ch:F165	genus	accepted						
 infospecies.ch:G859	guid:6249501187908482E063A011000A3204	Violella		infospecies.ch:F269	genus	accepted				terrestrial		
 infospecies.ch:G189	guid:6248AE2C9C2125FEE063A011000AB31B	Voitia	Hornsch.	infospecies.ch:F69	genus	accepted			0	terrestrial		
@@ -1807,6 +1821,7 @@ infospecies.ch:4289	guid:624950118FDC8482E063A011000A3204	Bagliettoa parmigera	(
 infospecies.ch:2687	guid:62495011899A8482E063A011000A3204	Bagliettoa parmigerella	(Zahlbr.) Vězda & Poelt	infospecies.ch:G867	species	accepted				terrestrial		
 infospecies.ch:4194	guid:624950118F7D8482E063A011000A3204	Bagliettoa steineri	(Kušan) Vězda	infospecies.ch:G867	species	accepted				terrestrial		
 infospecies.ch:1823	guid:6248DEEFDB66ACF0E063A011000ADCD3	Balearica pavonina	(Linnaeus, 1758)	infospecies.ch:G584	species	accepted			0	terrestrial		
+infospecies.ch:4994	guid:625A197C14B367DAE063A011000A8C8C	Barbastella barbastellus	(Schreber, 1774)	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:1125	guid:6248AE2CA10F25FEE063A011000AB31B	Barbilophozia atlantica	(Kaal.) M_ll.Frib.	infospecies.ch:G16	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-44	
 infospecies.ch:1141	guid:6248AE2CA11F25FEE063A011000AB31B	Barbilophozia attenuata	(Mart.) Loeske	infospecies.ch:G16	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-46	
 infospecies.ch:1186	guid:6248AE2CA14C25FEE063A011000AB31B	Barbilophozia barbata	(Schmidel ex Schreb.) Loeske	infospecies.ch:G16	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-50	
@@ -2807,6 +2822,8 @@ infospecies.ch:3284	guid:624950118BEF8482E063A011000A3204	Epilichen glauconigell
 infospecies.ch:4309	guid:624950118FF08482E063A011000A3204	Epilichen scabrosus	(Ach.) Clem.	infospecies.ch:G724	species	accepted				terrestrial		
 infospecies.ch:4589	guid:6249501191088482E063A011000A3204	Epiphloea byssina	(Hoffm.) Henssen & P.M. Jørg.	infospecies.ch:G725	species	accepted				terrestrial		
 infospecies.ch:215	guid:6248AE2C9D8125FEE063A011000AB31B	Epipterygium tozeri	(Grev.) Lindb.	infospecies.ch:G109	species	accepted			0	freshwater	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-1325	
+infospecies.ch:4995	guid:625A197C14B467DAE063A011000A8C8C	Eptesicus nilssonii	(Keyserling & Blasius, 1839)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:4996	guid:625A197C14B567DAE063A011000A8C8C	Eptesicus serotinus	(Schreber, 1774)	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:112	guid:6248AE2C9D1A25FEE063A011000AB31B	Eremonotus myriocarpus	(Carrington) Lindb. & Kaal. ex Pearson	infospecies.ch:G26	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-143	
 infospecies.ch:1992	guid:6248DEEFDC0FACF0E063A011000ADCD3	Eremophila alpestris	(Linnaeus, 1758)	infospecies.ch:G350	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/ohrenlerche	
 infospecies.ch:2028	guid:6248DEEFDC33ACF0E063A011000ADCD3	Erithacus rubecula	(Linnaeus, 1758)	infospecies.ch:G351	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/rotkehlchen	
@@ -3222,6 +3239,7 @@ infospecies.ch:2395	guid:6249501188768482E063A011000A3204	Hypotrachyna revoluta	
 infospecies.ch:3106	guid:624950118B3D8482E063A011000A3204	Hypotrachyna rockii	(Zahlbr.) Hale	infospecies.ch:G750	species	accepted				terrestrial		
 infospecies.ch:2398	guid:6249501188798482E063A011000A3204	Hypotrachyna sinuosa	(Sm.) Hale	infospecies.ch:G750	species	accepted				terrestrial		
 infospecies.ch:2404	guid:62495011887F8482E063A011000A3204	Hypotrachyna taylorensis	(M. E. Mitch.) Hale	infospecies.ch:G750	species	accepted				terrestrial		
+infospecies.ch:4997	guid:625A197C14B667DAE063A011000A8C8C	Hypsugo savii	(Bonaparte, 1837)	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:1904	guid:6248DEEFDBB7ACF0E063A011000ADCD3	Ichthyaetus audouinii	(Payraudeau, 1826)	infospecies.ch:G395	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/korallenmoewe	
 infospecies.ch:1913	guid:6248DEEFDBC0ACF0E063A011000ADCD3	Ichthyaetus melanocephalus	(Temminck, 1820)	infospecies.ch:G395	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/schwarzkopfmoewe	
 infospecies.ch:4360	guid:6249501190238482E063A011000A3204	Icmadophila ericetorum	(L.) Zahlbr.	infospecies.ch:G751	species	accepted				terrestrial		
@@ -3852,6 +3870,7 @@ infospecies.ch:420	guid:6248AE2C9E4E25FEE063A011000AB31B	Mielichhoferia mielichh
 infospecies.ch:419	guid:6248AE2C9E4D25FEE063A011000AB31B	Mielichhoferia mielichhoferiana	(Funck) Loeske	infospecies.ch:1465	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-1683	NISM: incl. Eurhynchium nivium
 infospecies.ch:1769	guid:6248DEEFDB30ACF0E063A011000ADCD3	Milvus migrans	(Boddaert, 1783)	infospecies.ch:G435	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/schwarzmilan	
 infospecies.ch:1768	guid:6248DEEFDB2FACF0E063A011000ADCD3	Milvus milvus	(Linnaeus, 1758)	infospecies.ch:G435	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/rotmilan	
+infospecies.ch:4989	guid:625A197C14AE67DAE063A011000A8C8C	Miniopterus schreibersii	(Kuhl, 1817)		species	accepted			0	terrestrial		
 infospecies.ch:2970	guid:624950118AB58482E063A011000A3204	Miriquidica aeneovirens	(Müll. Arg.) Hafellner	infospecies.ch:G781	species	accepted				terrestrial		
 infospecies.ch:3294	guid:624950118BF98482E063A011000A3204	Miriquidica atrofulva	(Sommerf.) A.J. Schwab & Rambold	infospecies.ch:G781	species	accepted				terrestrial		
 infospecies.ch:3138	guid:624950118B5D8482E063A011000A3204	Miriquidica complanata	(Körb.) Hertel & Rambold	infospecies.ch:G781	species	accepted				terrestrial		
@@ -3908,6 +3927,17 @@ infospecies.ch:886	guid:6248AE2CA02025FEE063A011000AB31B	Mylia taylorii	(Hook.) 
 infospecies.ch:2871	guid:624950118A528482E063A011000A3204	Myochroidea leprosula	(Arnold) Printzen, T. Sprib. & Tønsberg		species	accepted				terrestrial		
 infospecies.ch:4497	guid:6249501190AC8482E063A011000A3204	Myochroidea porphyrospoda	(Anzi) Printzen, T. Sprib. & Tønsberg		species	accepted				terrestrial		
 infospecies.ch:4387	guid:62495011903E8482E063A011000A3204	Myochroidea rufofusca	(Anzi) Printzen, T. Sprib. & Tønsberg		species	accepted				terrestrial		
+infospecies.ch:4998	guid:625A197C14B767DAE063A011000A8C8C	Myotis alcathoe	von Helversen & Heller, 2001	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:4999	guid:625A197C14B867DAE063A011000A8C8C	Myotis bechsteinii	(Kuhl, 1817)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5000	guid:625A197C14B967DAE063A011000A8C8C	Myotis blythii	(Tomes, 1857)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5001	guid:625A197C14BA67DAE063A011000A8C8C	Myotis brandtii	(Eversmann, 1845)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5002	guid:625A197C14BB67DAE063A011000A8C8C	Myotis capaccinii	(Bonaparte, 1837)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5003	guid:625A197C14BC67DAE063A011000A8C8C	Myotis crypticus	Ruedi, Ibáñez, Salicini, Juste, & Puechmaille, 2019	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5004	guid:625A197C14BD67DAE063A011000A8C8C	Myotis daubentonii	(Kuhl, 1817)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5005	guid:625A197C14BE67DAE063A011000A8C8C	Myotis emarginatus	(Geoffroy, 1806)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5006	guid:625A197C14BF67DAE063A011000A8C8C	Myotis myotis	(Borkhausen, 1797)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5007	guid:625A197C14C067DAE063A011000A8C8C	Myotis mystacinus	(Kuhl, 1817)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5008	guid:625A197C14C167DAE063A011000A8C8C	Myotis nattereri	(Kuhl, 1817)	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:3676	guid:624950118D778482E063A011000A3204	Myriolecis agardhiana s. lat.	(Ach.) Śliwa, Zhao Xin & Lumbsch	infospecies.ch:G900	species	accepted				terrestrial		
 infospecies.ch:4410	guid:6249501190558482E063A011000A3204	Myriolecis albescens	(Hoffm.) Śliwa, Zhao Xin & Lumbsch	infospecies.ch:G900	species	accepted				terrestrial		
 infospecies.ch:3379	guid:624950118C4E8482E063A011000A3204	Myriolecis antiqua	(J.R. Laundon) Śliwa, Zhao Xin & Lumbsch	infospecies.ch:G900	species	accepted				terrestrial		
@@ -3964,6 +3994,9 @@ infospecies.ch:1858	guid:6248DEEFDB89ACF0E063A011000ADCD3	Numenius arquata	(Linn
 infospecies.ch:1856	guid:6248DEEFDB87ACF0E063A011000ADCD3	Numenius phaeopus	(Linnaeus, 1758)	infospecies.ch:G450	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/regenbrachvogel	
 infospecies.ch:1857	guid:6248DEEFDB88ACF0E063A011000ADCD3	Numenius tenuirostris	Vieillot, 1817	infospecies.ch:G450	species	accepted			1	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/duennschnabelbrachvogel	
 infospecies.ch:2280	guid:6248DEEFDD2FACF0E063A011000ADCD3	Numida meleagris	(Linnaeus, 1758)	infospecies.ch:G451	species	accepted			0	terrestrial		
+infospecies.ch:5009	guid:625A197C14C267DAE063A011000A8C8C	Nyctalus lasiopterus	(Schreber, 1780)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5010	guid:625A197C14C367DAE063A011000A8C8C	Nyctalus leisleri	(Kuhl, 1817)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5011	guid:625A197C14C467DAE063A011000A8C8C	Nyctalus noctula	(Schreber, 1774)	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:2077	guid:6248DEEFDC64ACF0E063A011000ADCD3	Nycticorax nycticorax	(Linnaeus, 1758)	infospecies.ch:G452	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/nachtreiher	
 infospecies.ch:464	guid:6248AE2C9E7A25FEE063A011000AB31B	Nyholmiella obtusifolia	(Brid.) Holmen & E.Warncke	infospecies.ch:G3	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-1761	
 infospecies.ch:2202	guid:6248DEEFDCE1ACF0E063A011000ADCD3	Nymphicus hollandicus	(Kerr, 1792)	infospecies.ch:G453	species	accepted			0	terrestrial		
@@ -4283,6 +4316,10 @@ infospecies.ch:1974	guid:6248DEEFDBFDACF0E063A011000ADCD3	Picus canus	Gmelin, 17
 infospecies.ch:1973	guid:6248DEEFDBFCACF0E063A011000ADCD3	Picus viridis	Linnaeus, 1758	infospecies.ch:G485	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/gruenspecht	
 infospecies.ch:4001	guid:624950118EBC8482E063A011000A3204	Pilophorus cereolus	(Ach.) Th. Fr.	infospecies.ch:G651	species	accepted				terrestrial		
 infospecies.ch:2172	guid:6248DEEFDCC3ACF0E063A011000ADCD3	Pinicola enucleator	(Linnaeus, 1758)	infospecies.ch:G486	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/hakengimpel	
+infospecies.ch:5012	guid:625A197C14C567DAE063A011000A8C8C	Pipistrellus kuhlii	(Kuhl, 1817)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5013	guid:625A197C14C667DAE063A011000A8C8C	Pipistrellus nathusii	(Keyserling & Blasius, 1839)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5014	guid:625A197C14C767DAE063A011000A8C8C	Pipistrellus pipistrellus	(Schreber, 1774)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5015	guid:625A197C14C867DAE063A011000A8C8C	Pipistrellus pygmaeus	(Leach, 1825)	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:2476	guid:6249501188C78482E063A011000A3204	Placidiopsis custnani	(A. Massal.) Körb.	infospecies.ch:G798	species	accepted				terrestrial		
 infospecies.ch:3465	guid:624950118CA48482E063A011000A3204	Placidiopsis muelleri	Servít	infospecies.ch:G798	species	accepted				terrestrial		
 infospecies.ch:4400	guid:62495011904B8482E063A011000A3204	Placidiopsis oreades	Breuss	infospecies.ch:G798	species	accepted				terrestrial		
@@ -4365,6 +4402,9 @@ infospecies.ch:287	guid:6248AE2C9DC925FEE063A011000AB31B	Platyhypnum duriusculum
 infospecies.ch:293	guid:6248AE2C9DCF25FEE063A011000AB31B	Platyhypnum molle	(Dicks. ex Hedw.) Loeske	infospecies.ch:G271	species	accepted			0	freshwater	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-1553	
 infospecies.ch:295	guid:6248AE2C9DD125FEE063A011000AB31B	Platyhypnum norvegicum	(Schimp.) Ochyra	infospecies.ch:G271	species	accepted			0	freshwater	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-1554	
 infospecies.ch:299	guid:6248AE2C9DD525FEE063A011000AB31B	Platyhypnum smithii	(Sw.) Ochyra	infospecies.ch:G271	species	accepted			0	freshwater	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-1557	
+infospecies.ch:5016	guid:625A197C14C967DAE063A011000A8C8C	Plecotus auritus	(Linnaeus, 1758)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5017	guid:625A197C14CA67DAE063A011000A8C8C	Plecotus austriacus	(Fischer, 1829)	infospecies.ch:F279	species	accepted			0	terrestrial		
+infospecies.ch:5018	guid:625A197C14CB67DAE063A011000A8C8C	Plecotus macrobullaris	Kuzjakin, 1965	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:2196	guid:6248DEEFDCDBACF0E063A011000ADCD3	Plectrophenax nivalis	(Linnaeus, 1758)	infospecies.ch:G490	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/schneeammer	
 infospecies.ch:2146	guid:6248DEEFDCA9ACF0E063A011000ADCD3	Plegadis falcinellus	(Linnaeus, 1766)	infospecies.ch:G491	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/sichler	
 infospecies.ch:2810	guid:624950118A158482E063A011000A3204	Pleopsidium chlorophanum	(Wahlenb.) Zopf	infospecies.ch:G804	species	accepted				terrestrial		
@@ -4711,6 +4751,9 @@ infospecies.ch:619	guid:6248AE2C9F1525FEE063A011000AB31B	Rhabdoweisia crenulata	
 infospecies.ch:620	guid:6248AE2C9F1625FEE063A011000AB31B	Rhabdoweisia crispata	(Dicks.) Lindb.	infospecies.ch:G165	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-2098	
 infospecies.ch:623	guid:6248AE2C9F1925FEE063A011000AB31B	Rhabdoweisia fugax	(Hedw.) Bruch & Schimp.	infospecies.ch:G165	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-2100	
 infospecies.ch:3250	guid:624950118BCD8482E063A011000A3204	Rhaphidicyrtis trichosporella	(Nyl.) Vain.		species	accepted				terrestrial		
+infospecies.ch:4991	guid:625A197C14B067DAE063A011000A8C8C	Rhinolophus euryale	Blasius, 1853	infospecies.ch:F278	species	accepted			0	terrestrial		
+infospecies.ch:4992	guid:625A197C14B167DAE063A011000A8C8C	Rhinolophus ferrumequinum	(Schreber, 1774)	infospecies.ch:F278	species	accepted			0	terrestrial		
+infospecies.ch:4993	guid:625A197C14B267DAE063A011000A8C8C	Rhinolophus hipposideros	(Borkhausen, 1797)	infospecies.ch:F278	species	accepted			0	terrestrial		
 infospecies.ch:2531	guid:6249501188FE8482E063A011000A3204	Rhizocarpon alpicola	(Anzi) Rabenh.	infospecies.ch:G957	species	accepted				terrestrial		
 infospecies.ch:4053	guid:624950118EF08482E063A011000A3204	Rhizocarpon atroflavescens	Lynge	infospecies.ch:G957	species	accepted				terrestrial		
 infospecies.ch:2532	guid:6249501188FF8482E063A011000A3204	Rhizocarpon badioatrum	(Flörke ex Spreng.) Th. Fr.	infospecies.ch:G957	species	accepted				terrestrial		
@@ -5260,6 +5303,7 @@ infospecies.ch:1935	guid:6248DEEFDBD6ACF0E063A011000ADCD3	Syrrhaptes paradoxus	(
 infospecies.ch:435	guid:6248AE2C9E5D25FEE063A011000AB31B	Syzygiella autumnalis	(DC.) K.Feldberg & al.	infospecies.ch:G248	species	accepted			0	terrestrial	http://www.swissbryophytes.ch/index.php/de/verbreitung?taxon_id=nism-171	
 infospecies.ch:2117	guid:6248DEEFDC8CACF0E063A011000ADCD3	Tachybaptus ruficollis	(Pallas, 1764)	infospecies.ch:G550	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/zwergtaucher	
 infospecies.ch:1963	guid:6248DEEFDBF2ACF0E063A011000ADCD3	Tachymarptis melba	(Linnaeus, 1758)	infospecies.ch:G552	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/alpensegler	
+infospecies.ch:4990	guid:625A197C14AF67DAE063A011000A8C8C	Tadarida teniotis	(Rafinesque, 1814)	infospecies.ch:F277	species	accepted			0	terrestrial		
 infospecies.ch:2329	guid:6248DEEFDD60ACF0E063A011000ADCD3	Tadorna cana	(Gmelin, 1789)	infospecies.ch:G553	species	accepted			0	terrestrial		
 infospecies.ch:2328	guid:6248DEEFDD5FACF0E063A011000ADCD3	Tadorna ferruginea	(Pallas, 1764)	infospecies.ch:G553	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/rostgans	
 infospecies.ch:2333	guid:6248DEEFDD64ACF0E063A011000ADCD3	Tadorna tadorna	(Linnaeus, 1758)	infospecies.ch:G553	species	accepted			0	terrestrial	https://www.vogelwarte.ch/voegel-der-schweiz/brandgans	
@@ -5671,6 +5715,7 @@ infospecies.ch:2940	guid:624950118A978482E063A011000A3204	Verrucula helvetica	(B
 infospecies.ch:2969	guid:624950118AB48482E063A011000A3204	Verrucula protearia	(Zehetl.) Nav.-Ros. & Cl. Roux	infospecies.ch:G857	species	accepted				terrestrial		
 infospecies.ch:4202	guid:624950118F858482E063A011000A3204	Verruculopsis lecideoides s. lat.	(A. Massal.) Gueidan & Cl. Roux	infospecies.ch:G858	species	accepted				terrestrial		
 infospecies.ch:3603	guid:624950118D2E8482E063A011000A3204	Verseghya thysanophora	(R.C. Harris) S.Y. Kondr., Lőkös, Farkas & Hur		species	accepted				terrestrial		
+infospecies.ch:5019	guid:625A197C14CC67DAE063A011000A8C8C	Vespertilio murinus	Linnaeus, 1758	infospecies.ch:F279	species	accepted			0	terrestrial		
 infospecies.ch:2695	guid:6249501189A28482E063A011000A3204	Vezdaea aestivalis	(Ohlert) Tscherm.-Woess & Poelt		species	accepted				terrestrial		
 infospecies.ch:2696	guid:6249501189A38482E063A011000A3204	Vezdaea leprosa	James) Vězda		species	accepted				terrestrial		
 infospecies.ch:2697	guid:6249501189A48482E063A011000A3204	Vezdaea retigera	Poelt & Döbbeler		species	accepted				terrestrial		
@@ -6268,6 +6313,11 @@ infospecies.ch:4873	guid:6249501192248482E063A011000A3204	Dermatocarpon miniatum
 infospecies.ch:4874	guid:6249501192258482E063A011000A3204	Dermatocarpon miniatum var. miniatum	(L.) W. Mann	infospecies.ch:2727	variety	accepted				terrestrial		
 infospecies.ch:1745	guid:6248AE2CA37B25FEE063A011000AB31B	Encalypta rhaptocarpa var. leptodon	Lindb.	infospecies.ch:1043	variety	synonym			0	terrestrial		
 infospecies.ch:1746	guid:6248AE2CA37C25FEE063A011000AB31B	Encalypta rhaptocarpa var. rhaptocarpa	Schw_gr.	infospecies.ch:1044	variety	synonym			0	terrestrial		
+infospecies.ch:5035	guid:625A197C14DC67DAE063A011000A8C8C	Eptesicus/Hypsugo nilssonii/savii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5036	guid:625A197C14DD67DAE063A011000A8C8C	Eptesicus/Myotis serotinus/myotis/blythii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5037	guid:625A197C14DE67DAE063A011000A8C8C	Eptesicus/Nyctalus sp.	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5038	guid:625A197C14DF67DAE063A011000A8C8C	Eptesicus/Vespertilio sp.	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5039	guid:625A197C14E067DAE063A011000A8C8C	Eptesicus/Vespertilio/Nyctalus sp.	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
 infospecies.ch:1737	guid:6248AE2CA37325FEE063A011000AB31B	Eurhynchiastrum pulchellum var. diversifolium		infospecies.ch:222	variety	synonym			0	terrestrial		NISM: D |
 infospecies.ch:1752	guid:6248AE2CA38225FEE063A011000AB31B	Eurhynchiastrum pulchellum var. pulchellum	(Hedw.) Ignatov & Huttunen	infospecies.ch:1189	variety	synonym		infospecies.ch:ref:1633	0	terrestrial		NISM: Ppr _ D | excl. subsp. diversifolium, incl. praecox
 infospecies.ch:4875	guid:6249501192268482E063A011000A3204	Farnoldia hypocrita var. hypocrita	(A. Massal.) Fröberg	infospecies.ch:2943	variety	accepted				terrestrial		
@@ -6288,6 +6338,7 @@ infospecies.ch:1747	guid:6248AE2CA37D25FEE063A011000AB31B	Hypnum pallescens var.
 infospecies.ch:1741	guid:6248AE2CA37725FEE063A011000AB31B	Hypnum pallescens var. reptile	(Michx.) Husn.	infospecies.ch:336	variety	synonym			0	terrestrial		NISM: PALr | incl. Hypnum reptile
 infospecies.ch:1742	guid:6248AE2CA37825FEE063A011000AB31B	Hypnum revolutum var. dolomiticum	(Milde) M_nk.	infospecies.ch:344	variety	synonym			0	terrestrial		NISM: Drm |
 infospecies.ch:1748	guid:6248AE2CA37E25FEE063A011000AB31B	Hypnum revolutum var. revolutum	(Mitt.) Lindb.	infospecies.ch:1063	variety	synonym			0	terrestrial		NISM: R | excl. H. dolomiticum
+infospecies.ch:5040	guid:625A197C14E167DAE063A011000A8C8C	Hypsugo/Pipistrellus savii/kuhlii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
 infospecies.ch:4963	guid:62495011927E8482E063A011000A3204	Lathagrium cristatum var. cristatum	(L.) Otálora, P.M. Jørg. & Wedin	infospecies.ch:3656	variety	accepted				terrestrial		
 infospecies.ch:4951	guid:6249501192728482E063A011000A3204	Lathagrium cristatum var. marginale	(Huds.) ined.	infospecies.ch:3656	variety	provisionally accepted				terrestrial		
 infospecies.ch:4966	guid:6249501192818482E063A011000A3204	Lathagrium undulatum var. granulosum	(Degel.) ined.	infospecies.ch:3673	variety	provisionally accepted				terrestrial		
@@ -6320,6 +6371,21 @@ infospecies.ch:4976	guid:62495011928B8482E063A011000A3204	Micarea lignaria var. 
 infospecies.ch:4943	guid:62495011926A8482E063A011000A3204	Micarea lignaria var. lignaria	(Ach.) Hedl.	infospecies.ch:2767	variety	accepted				terrestrial		
 infospecies.ch:4894	guid:6249501192398482E063A011000A3204	Miriquidica nigroleprosa var. liljenstroemii	(Du Rietz) Owe – Larss. & Rambold	infospecies.ch:4508	variety	accepted				terrestrial		
 infospecies.ch:4895	guid:62495011923A8482E063A011000A3204	Miriquidica nigroleprosa var. nigroleprosa	(Vain.) Hertel & Rambold	infospecies.ch:4508	variety	accepted				terrestrial		
+infospecies.ch:5021	guid:625A197C14CE67DAE063A011000A8C8C	Myotis alcathoe/emarginatus	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5020	guid:625A197C14CD67DAE063A011000A8C8C	Myotis alcathoe/mystacinus/brandtii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5023	guid:625A197C14D067DAE063A011000A8C8C	Myotis bechsteinii/brandtii/mystacinus	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5026	guid:625A197C14D367DAE063A011000A8C8C	Myotis blythii/myotis/crypticus/nattereri	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5030	guid:625A197C14D767DAE063A011000A8C8C	Myotis crypticus/nattereri	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5029	guid:625A197C14D667DAE063A011000A8C8C	Myotis daubentonii/capaccinii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5027	guid:625A197C14D467DAE063A011000A8C8C	Myotis emarginatus/mystacinus/brandtii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5024	guid:625A197C14D167DAE063A011000A8C8C	Myotis myotis et blythii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5025	guid:625A197C14D267DAE063A011000A8C8C	Myotis myotis/blythii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5028	guid:625A197C14D567DAE063A011000A8C8C	Myotis mystacinus/brandtii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5022	guid:625A197C14CF67DAE063A011000A8C8C	Myotis mystacinus/brandtii/emarginatus/bechsteinii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5031	guid:625A197C14D867DAE063A011000A8C8C	Nyctalus noctula/lasiopterus	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5041	guid:625A197C14E267DAE063A011000A8C8C	Nyctalus/Tadarida sp.	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5042	guid:625A197C14E367DAE063A011000A8C8C	Nyctalus/Vespertilio leisleri/murinus	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5043	guid:625A197C14E467DAE063A011000A8C8C	Nyctalus/Vespertilio sp.	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
 infospecies.ch:4945	guid:62495011926C8482E063A011000A3204	Ophioparma ventosa var. cuprigena	(Poelt) Hafellner & R.W. Rogers	infospecies.ch:4338	variety	accepted				terrestrial		
 infospecies.ch:4944	guid:62495011926B8482E063A011000A3204	Ophioparma ventosa var. ventosa	(L.) Norman	infospecies.ch:4338	variety	accepted				terrestrial		
 infospecies.ch:1750	guid:6248AE2CA38025FEE063A011000AB31B	Orthotrichum speciosum var. speciosum	Nees	infospecies.ch:1089	variety	synonym			0	terrestrial		NISM: S - | excl. O. killiasii, L. breviseta
@@ -6332,6 +6398,11 @@ infospecies.ch:4897	guid:62495011923C8482E063A011000A3204	Physcia caesia var. ca
 infospecies.ch:4898	guid:62495011923D8482E063A011000A3204	Physcia caesia var. rhaetica	Frey	infospecies.ch:2772	variety	accepted				terrestrial		
 infospecies.ch:4899	guid:62495011923E8482E063A011000A3204	Physconia muscigena var. bayeri	(Nádv.) Poelt	infospecies.ch:3999	variety	accepted				terrestrial		
 infospecies.ch:4900	guid:62495011923F8482E063A011000A3204	Physconia muscigena var. muscigena	(Ach.) Poelt	infospecies.ch:3999	variety	accepted				terrestrial		
+infospecies.ch:5032	guid:625A197C14D967DAE063A011000A8C8C	Pipistrellus kuhlii/nathusii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5034	guid:625A197C14DB67DAE063A011000A8C8C	Pipistrellus pipistrellus/nathusii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5033	guid:625A197C14DA67DAE063A011000A8C8C	Pipistrellus pipistrellus/pygmaeus	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5044	guid:625A197C14E567DAE063A011000A8C8C	Pipistrellus/Miniopterus pipistrellus/schreibersii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
+infospecies.ch:5045	guid:625A197C14E667DAE063A011000A8C8C	Pipistrellus/Miniopterus pygmaeus/schreibersii	aggr.	infospecies.ch:F279	variety	accepted			0	terrestrial		
 infospecies.ch:4901	guid:6249501192408482E063A011000A3204	Placidium lachneum var. lachneum	(Ach.) B. de Lesd.	infospecies.ch:3705	variety	accepted				terrestrial		
 infospecies.ch:4902	guid:6249501192418482E063A011000A3204	Placidium lachneum var. oleosum	(Breuss) Breuss	infospecies.ch:3705	variety	accepted				terrestrial		
 infospecies.ch:4942	guid:6249501192698482E063A011000A3204	Placynthium stenophyllum var. isidiatum	Henssen	infospecies.ch:3428	variety	accepted				terrestrial		

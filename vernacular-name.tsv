@@ -1,4 +1,46 @@
 TAXONID	NAME	LANGUAGE
+infospecies.ch:F277	Fam. Bulldoggfledermäuse	de
+infospecies.ch:F277	Fam. Molossidés	fr
+infospecies.ch:F277	Fam. Molossidi	it
+infospecies.ch:F278	Fam. Hufeisennasenfledermäuse	de
+infospecies.ch:F278	Fam. Rhinolophidés	fr
+infospecies.ch:F278	Fam. Rinolofidi	it
+infospecies.ch:F279	Glattnasenfledermäuse	de
+infospecies.ch:F279	Fam. Vespertilionidés	fr
+infospecies.ch:F279	Fam. Vespertilionidi	it
+infospecies.ch:G970	Gattung Miniopterus	de
+infospecies.ch:G970	Genre Miniopterus	fr
+infospecies.ch:G970	Genere Miniopterus	it
+infospecies.ch:G971	Gattung Tadarida	de
+infospecies.ch:G971	Genre Tadarida	fr
+infospecies.ch:G971	Genere Tadarida	it
+infospecies.ch:G972	Gattung Rhinolophus	de
+infospecies.ch:G972	Genre Rhinolophus	fr
+infospecies.ch:G972	Genere Rhinolophus	it
+infospecies.ch:G973	Mopsfledermäuse	de
+infospecies.ch:G973	Genre Barbastella	fr
+infospecies.ch:G973	Genere Barbastella	it
+infospecies.ch:G974	Gattung Eptesicus	de
+infospecies.ch:G974	Genre Eptesicus	fr
+infospecies.ch:G974	Genere Eptesicus	it
+infospecies.ch:G975	Gattung Hypsugo	de
+infospecies.ch:G975	Genre Hypsugo	fr
+infospecies.ch:G975	Genere Hypsugo	it
+infospecies.ch:G976	Gattung Myotis	de
+infospecies.ch:G976	Genre Myotis	fr
+infospecies.ch:G976	Genere Myotis	it
+infospecies.ch:G977	Gattung Nyctalus	de
+infospecies.ch:G977	Genre Nyctalus	fr
+infospecies.ch:G977	Genere Nyctalus	it
+infospecies.ch:G978	Gattung Pipistrellus	de
+infospecies.ch:G978	Genre Pipistrellus	fr
+infospecies.ch:G978	Genere Pipistrellus	it
+infospecies.ch:G979	Gattung Plecotus	de
+infospecies.ch:G979	Genre Plecotus	fr
+infospecies.ch:G979	Genere Plecotus	it
+infospecies.ch:G980	Gattung Vespertilio	de
+infospecies.ch:G980	Genre Vespertilio	fr
+infospecies.ch:G980	Genere Vespertilio	it
 infospecies.ch:0	T_uschendes Starknervmoos	de
 infospecies.ch:0	Palustrielle trompeuse	fr
 infospecies.ch:10	Glattes Hundszahnmoos	de
@@ -5110,20 +5152,191 @@ infospecies.ch:497	Philonotis commun	fr
 infospecies.ch:4974	Randlose Kuchenflechte	de
 infospecies.ch:498	M_rkisches Quellmoos	de
 infospecies.ch:498	Petit philonotis	fr
+infospecies.ch:4989	Langflügelfledermaus	de
+infospecies.ch:4989	Minioptère de Schreibers	fr
+infospecies.ch:4989	Miniottero	it
 infospecies.ch:499	Steifes Quellmoos	de
 infospecies.ch:499	Philonotis rigide	fr
+infospecies.ch:4990	Europäische Bulldoggfledermaus	de
+infospecies.ch:4990	Molosse de Cestoni	fr
+infospecies.ch:4990	Molosso di Cestoni	it
+infospecies.ch:4991	Mittelmeer-Hufeisennase	de
+infospecies.ch:4991	Rhinolophe euryale	fr
+infospecies.ch:4991	Rinolofo euriale	it
+infospecies.ch:4992	Grosse Hufeisennase	de
+infospecies.ch:4992	Grand rhinolophe	fr
+infospecies.ch:4992	Rinolofo maggiore	it
+infospecies.ch:4993	Kleine Hufeisennase	de
+infospecies.ch:4993	Petit rhinolophe	fr
+infospecies.ch:4993	Rinolofo minore	it
+infospecies.ch:4994	Mopsfledermaus	de
+infospecies.ch:4994	Barbastelle d'Europe	fr
+infospecies.ch:4994	Barbastello	it
+infospecies.ch:4995	Nordfledermaus	de
+infospecies.ch:4995	Sérotine de Nilsson	fr
+infospecies.ch:4995	Serotino di Nilsson	it
+infospecies.ch:4996	Breitflügelfledermaus	de
+infospecies.ch:4996	Sérotine commune	fr
+infospecies.ch:4996	Serotino comune	it
+infospecies.ch:4997	Alpenfledermaus	de
+infospecies.ch:4997	Vespère de Savi	fr
+infospecies.ch:4997	Pipistrello di Savi	it
+infospecies.ch:4998	Nymphenfledermaus	de
+infospecies.ch:4998	Murin d'Alcathoé	fr
+infospecies.ch:4998	Vespertilio di Alcathoe	it
+infospecies.ch:4999	Bechsteinfledermaus	de
+infospecies.ch:4999	Murin de Bechstein	fr
+infospecies.ch:4999	Vespertilio di Bechstein	it
 infospecies.ch:5	Galmei-Zwerglebermoos	de
 infospecies.ch:5	C_phalozielle _ feuilles _pineuses	fr
 infospecies.ch:500	Zeilen-Quellmoos	de
 infospecies.ch:500	Philonotis rang_e	fr
+infospecies.ch:5000	Kleines Mausohr	de
+infospecies.ch:5000	Petit murin	fr
+infospecies.ch:5000	Vespertilio di Blyth	it
+infospecies.ch:5001	Brandtfledermaus	de
+infospecies.ch:5001	Murin de Brandt	fr
+infospecies.ch:5001	Vespertilio di Brandt	it
+infospecies.ch:5002	Langfussfledermaus	de
+infospecies.ch:5002	Murin de Capaccini	fr
+infospecies.ch:5002	Vespertilio di Capaccini	it
+infospecies.ch:5003	Kryptische Fledermaus	de
+infospecies.ch:5003	Murin cryptique	fr
+infospecies.ch:5003	Vespertilio criptico	it
+infospecies.ch:5004	Wasserfledermaus	de
+infospecies.ch:5004	Murin de Daubenton	fr
+infospecies.ch:5004	Vespertilio di Daubenton	it
+infospecies.ch:5005	Wimperfledermaus	de
+infospecies.ch:5005	Murin à oreilles échancrées	fr
+infospecies.ch:5005	Vespertilio smarginato	it
+infospecies.ch:5006	Grosses Mausohr	de
+infospecies.ch:5006	Grand murin	fr
+infospecies.ch:5006	Vespertilio maggiore	it
+infospecies.ch:5007	Bartfledermaus	de
+infospecies.ch:5007	Murin à moustaches	fr
+infospecies.ch:5007	Vespertilio mustacchino	it
+infospecies.ch:5008	Fransenfledermaus	de
+infospecies.ch:5008	Murin de Natterer	fr
+infospecies.ch:5008	Vespertilio di Natterer	it
+infospecies.ch:5009	Riesenabendsegler	de
+infospecies.ch:5009	Grande noctule	fr
+infospecies.ch:5009	Nottola gigante	it
 infospecies.ch:501	Feinfilziges Quellmoos	de
 infospecies.ch:501	Philonotis nordique	fr
+infospecies.ch:5010	Kleiner Abendsegler	de
+infospecies.ch:5010	Noctule de Leisler	fr
+infospecies.ch:5010	Nottola di Leisler	it
+infospecies.ch:5011	Grosser Abendsegler	de
+infospecies.ch:5011	Noctule commune	fr
+infospecies.ch:5011	Nottola comune	it
+infospecies.ch:5012	Weissrandfledermaus	de
+infospecies.ch:5012	Pipistrelle de Kuhl	fr
+infospecies.ch:5012	Pipistrello albolimbato	it
+infospecies.ch:5013	Rauhautfledermaus	de
+infospecies.ch:5013	Pipistrelle de Nathusius	fr
+infospecies.ch:5013	Pipistrello di Nathusius	it
+infospecies.ch:5014	Zwergfledermaus	de
+infospecies.ch:5014	Pipistrelle commune	fr
+infospecies.ch:5014	Pipistrello nano	it
+infospecies.ch:5015	Mückenfledermaus	de
+infospecies.ch:5015	Pipistrelle pygmée	fr
+infospecies.ch:5015	Pipistrello soprano	it
+infospecies.ch:5016	Braunes Langohr	de
+infospecies.ch:5016	Oreillard brun	fr
+infospecies.ch:5016	Orecchione comune	it
+infospecies.ch:5017	Graues Langohr	de
+infospecies.ch:5017	Oreillard gris	fr
+infospecies.ch:5017	Orecchione meridionale	it
+infospecies.ch:5018	Alpenlangohr	de
+infospecies.ch:5018	Oreillard montagnard	fr
+infospecies.ch:5018	Orecchione alpino	it
+infospecies.ch:5019	Zweifarbfledermaus	de
+infospecies.ch:5019	Sérotine bicolore	fr
+infospecies.ch:5019	Serotino bicolore	it
 infospecies.ch:502	Weitm_ndiges Blasenm_tzenmoos	de
 infospecies.ch:502	Korrigan _ large orifice	fr
+infospecies.ch:5020	Nymphen-/Bart-/Brandtfledermaus	de
+infospecies.ch:5020	Murin à museau sombre (d'Alcathoé/à moustaches/de Brandt)	fr
+infospecies.ch:5020	Vespertilio di Alcathoe/mustacchino/di Brandt	it
+infospecies.ch:5021	Nymphen-/Wimperfledermaus	de
+infospecies.ch:5021	Murin d'Alcathoé/à oreilles échancrées	fr
+infospecies.ch:5021	Vespertilio di Alcathoe/smarginato	it
+infospecies.ch:5022	Bart-/Brandt-/Wimper-/Bechsteinfledermaus	de
+infospecies.ch:5022	Murin à moustaches/de Brandt/à oreilles échancrées/de Bechstein	fr
+infospecies.ch:5022	Vespertilio mustacchino/di Brandt/smarginato/di Bechstein	it
+infospecies.ch:5023	Bechstein-/Brandt-/Bartfledermaus	de
+infospecies.ch:5023	Murin de Bechstein/de Brandt/à moustaches	fr
+infospecies.ch:5023	Vespertilio di Bechstein/di Brandt/mustacchino	it
+infospecies.ch:5024	Grosses UND Kleines Mausohr	de
+infospecies.ch:5024	Grand ET Petit murin	fr
+infospecies.ch:5024	Vespertilio maggiore e di Blyth	it
+infospecies.ch:5025	Grosses/ Kleines Mausohr	de
+infospecies.ch:5025	Grand/Petit murin	fr
+infospecies.ch:5025	Vespertilio maggiore/di Blyth	it
+infospecies.ch:5026	Kleines/Grosses Mausohr/Kryptisch/Fransenfledermaus	de
+infospecies.ch:5026	Petit/Grand murin/Murin de Natterer/cryptique	fr
+infospecies.ch:5026	Vespertilio di Blyth/maggiore/criptico/di Natterer	it
+infospecies.ch:5027	Wimper-/Bart-/Brandtfledermaus	de
+infospecies.ch:5027	Murin à oreilles échancrées/à moustaches/de Brandt	fr
+infospecies.ch:5027	Vespertilio smarginato/mustacchino/di Brandt	it
+infospecies.ch:5028	Bart-/Brandtfledermaus	de
+infospecies.ch:5028	Murin à moustaches/de Brandt	fr
+infospecies.ch:5028	Vespertilio mustacchino/di Brandt	it
+infospecies.ch:5029	Wasser-/Langfussfledermaus	de
+infospecies.ch:5029	Murin de Daubenton/de Capaccini	fr
+infospecies.ch:5029	Vespertilio di Daubenton/di Capaccini	it
 infospecies.ch:503	Schlammmoos	de
 infospecies.ch:503	Korrigan _tal_	fr
+infospecies.ch:5030	Kryptische Fledermaus/Fransenfledermaus	de
+infospecies.ch:5030	Murin cryptique/de Natterer	fr
+infospecies.ch:5030	Vespertilio criptico/di Natterer	it
+infospecies.ch:5031	Grosser Abendsegler/Riesenabendsegler	de
+infospecies.ch:5031	Noctule commune/Grande noctule	fr
+infospecies.ch:5031	Nottola comune/gigante	it
+infospecies.ch:5032	Rauhaut- / Weissrandfledermaus	de
+infospecies.ch:5032	Pipistrelle de Nathusius/de Kuhl	fr
+infospecies.ch:5032	Pipistrello albolimbato/di Nathusius	it
+infospecies.ch:5033	Zwerg-/Mückenfledermaus	de
+infospecies.ch:5033	Pipistrelle commune/pygmée	fr
+infospecies.ch:5033	Pipistrello nano/soprano	it
+infospecies.ch:5034	Zwerg-/Rauhautfledermaus	de
+infospecies.ch:5034	Pipistrelle commune/de Nathusius	fr
+infospecies.ch:5034	Pipistrello nano/di Nathusius	it
+infospecies.ch:5035	Nord-/Alpenfledermaus	de
+infospecies.ch:5035	Sérotine de Nilsson/Vespère de Savi	fr
+infospecies.ch:5035	Serotino di Nilsson/Pipistrello di Savi	it
+infospecies.ch:5036	Breitflügelfledermaus/Grosses/Kleines Mausohr	de
+infospecies.ch:5036	Sérotine commune/Grand/Petit murin	fr
+infospecies.ch:5036	Serotino comune/Vespertilio maggiore/di Blyth	it
+infospecies.ch:5037	Gattung Eptesicus/Nyctalus	de
+infospecies.ch:5037	Genre Eptesicus/Nyctalus	fr
+infospecies.ch:5037	Genere Eptesicus/Nyctalus	it
+infospecies.ch:5038	Gattung Eptesicus/ Gattung Vespertilio	de
+infospecies.ch:5038	Genre Eptesicus/Vespertilio	fr
+infospecies.ch:5038	Genere Eptesicus/Vespertilio	it
+infospecies.ch:5039	Gattung Eptesicus/Vespterilio/Nyctalus	de
+infospecies.ch:5039	Genre Eptesicus/Vespertilio/Nyctalus	fr
+infospecies.ch:5039	Genere Eptesicus/Vespertilio/Nyctalus	it
 infospecies.ch:504	Dichtes Rundlebermoos	de
 infospecies.ch:504	Jongermanne chevelue	fr
+infospecies.ch:5040	Alpen-/Weissrandfledermaus	de
+infospecies.ch:5040	Vespère de Savi/Pipistrelle de Kuhl	fr
+infospecies.ch:5040	Pipistrello di Savi/albolimbato	it
+infospecies.ch:5041	Gattung Nyctalus/Tadarida	de
+infospecies.ch:5041	Genre Nyctalus/Tadarida	fr
+infospecies.ch:5041	Genere Nyctalus/Tadarida	it
+infospecies.ch:5042	Kleiner Abendsegler/ Zweifarbfledermaus	de
+infospecies.ch:5042	Noctule de Leisler/Sérotine bicolore	fr
+infospecies.ch:5042	Nottola di Leisler/Serotino bicolore	it
+infospecies.ch:5043	Gattung Nyctalus/Vespertilio	de
+infospecies.ch:5043	Genre Nyctalus/Vespertilio	fr
+infospecies.ch:5043	Genere Nottola/Vespertilio	it
+infospecies.ch:5044	Zwerg-/Langflügelfledermaus	de
+infospecies.ch:5044	Pipistrelle commune/Minioptère de Schreibers	fr
+infospecies.ch:5044	Pipistrello nano/Miniottero	it
+infospecies.ch:5045	Mücken-/Langflügelfledermaus	de
+infospecies.ch:5045	Pipistrelle pygmée/Minioptère de Schreibers	fr
+infospecies.ch:5045	Pipistrello soprano/Miniottero	it
 infospecies.ch:506	Birnf_rmiges Blasenm_tzenmoos	de
 infospecies.ch:506	Korrigan piriforme	fr
 infospecies.ch:507	Kugelf_rmiges Blasenm_tzenmoos	de
